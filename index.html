@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Random Numbers & Date</title>
+</head>
+<body>
+  <h2>Random Set of Numbers</h2>
+  <p id="set"></p>
+
+  <h2>Rounded Random Number</h2>
+  <p id="rounded"></p>
+
+  <h2>Current Date</h2>
+  <p id="date"></p>
+
+  <script>
+   
+    let numberSet = "";
+    for (let i = 0; i < 5; i++) {
+      let num = Math.random() * 100;
+      numberSet += num.toFixed(2) + " ";
+    }
+    document.getElementById("set").innerText = numberSet;
+    
+    let today = new Date();
+    let formattedDate = today.toDateString();
+    document.getElementById("date").innerText = formattedDate;
+    
+    let randomNum = Math.random() * 50; 
+    let roundedNum = Math.round(randomNum);
+    document.getElementById("rounded").innerText = roundedNum;
+
+  </script>
+</body>
+</html>
